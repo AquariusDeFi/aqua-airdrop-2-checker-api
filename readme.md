@@ -1,12 +1,15 @@
 <div id="top"></div>
 
+> [!IMPORTANT]
+> **No longer maintained.** The code is kept for reference only.
+
 
 <!-- PROJECT SHIELDS -->
 [![Contributors][contributors-shield]][contributors-url]
 [![Forks][forks-shield]][forks-url]
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
-[![MIT License][license-shield]][license-url]
+[![License: BSL 1.1][license-shield]][license-url]
 
 
 
@@ -160,6 +163,6 @@ Project Link: [https://github.com/AquaToken/aqua-airdrop-2-checker-api](https://
 [stars-url]: https://github.com/AquaToken/aqua-airdrop-2-checker-api/stargazers
 [issues-shield]: https://img.shields.io/github/issues/AquaToken/aqua-airdrop-2-checker-api.svg?style=for-the-badge
 [issues-url]: https://github.com/AquaToken/aqua-airdrop-2-checker-api/issues
-[license-shield]: https://img.shields.io/github/license/AquaToken/aqua-airdrop-2-checker-api.svg?style=for-the-badge
-[license-url]: https://github.com/AquaToken/aqua-airdrop-2-checker-api/blob/master/LICENSE.txt
+[license-shield]: https://img.shields.io/badge/license-BSL%201.1-blue.svg?style=for-the-badge
+[license-url]: https://github.com/AquariusDeFi/aqua-airdrop-2-checker-api/blob/master/LICENSE
 [product-screenshot]: images/screenshot.png
